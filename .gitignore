@@ -1,1 +1,8 @@
+.env
+*.db
+__pycache__/
+*.log
+*.pyc
 venv/
+.venv/
+.claude

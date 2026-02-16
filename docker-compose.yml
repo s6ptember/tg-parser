@@ -1,0 +1,10 @@
+services:
+  monitor:
+    build: .
+    restart: always
+    env_file: .env
+    volumes:
+      - ./data:/app/data
+    environment:
+      - DATABASE_URL=sqlite+aiosqlite:///./data/iphone_monitor.db
+      - LOG_FILE=/app/data/iphone_monitor.log
